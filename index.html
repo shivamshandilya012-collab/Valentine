@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Garima ❤️</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff6a88, #ff99ac);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.heart {
+  position: absolute;
+  bottom: -20px;
+  font-size: 22px;
+  animation: floatUp 7s linear infinite;
+  opacity: 0.9;
+}
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-120vh) scale(2); opacity: 0; }
+}
+.card {
+  background: #fff;
+  width: 90%;
+  max-width: 420px;
+  border-radius: 22px;
+  padding: 22px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+  z-index: 10;
+  animation: pop 1s ease;
+}
+@keyframes pop {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+h1 {
+  color: #ff3b6f;
+  font-size: 1.7rem;
+}
+.big-heart {
+  font-size: 2.8rem;
+  animation: beat 1.2s infinite;
+}
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.4); }
+}
+.buttons {
+  margin-top: 20px;
+}
+button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+#yesBtn { background: #ff3b6f; color: #fff; }
+#noBtn { background: #ddd; margin-left: 10px; }
+.success { display: none; }
+</style>
+</head>
+<body>
+
+<span class="heart" style="left:10%">❤️</span>
+<span class="heart" style="left:30%">💖</span>
+<span class="heart" style="left:50%">💕</span>
+<span class="heart" style="left:70%">💞</span>
+
+<div class="card" id="mainCard">
+  <div class="big-heart">❤️</div>
+  <h1>Garima, would you be my Valentine?</h1>
+  <p>Just one question… asked with all my heart 💕</p>
+  <div class="buttons">
+    <button id="yesBtn">Yes 💖</button>
+    <button id="noBtn">No 🙈</button>
+  </div>
+</div>
+
+<div class="card success" id="successCard">
+  <div class="big-heart">💍</div>
+  <h1>She said YES!!! 💖</h1>
+  <p>I found my perfect 🥰</p>
+</div>
+
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/450p7goxZqg?autoplay=1&loop=1&playlist=450p7goxZqg"
+allow="autoplay"></iframe>
+
+<script>
+document.getElementById("yesBtn").onclick = function(){
+  document.getElementById("mainCard").style.display="none";
+  document.getElementById("successCard").style.display="block";
+}
+</script>
+
+</body>
+</html>
